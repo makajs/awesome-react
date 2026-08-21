@@ -1,0 +1,4 @@
+{
+  "name": "awesome-react",
+  "install": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ruby ca-certificates && sudo gem install awesome_bot"
+}
